@@ -7,5 +7,5 @@ jobs:
       runs-on: ubuntu-22.04
       steps:
           - name: roy
-            echo "hey roy"
+            run: echo "hey roy"
   
