@@ -1,3 +1,11 @@
 name: myfirstworkfow
-on: push
-    
+on: 
+    push:
+    workflow-dispatch: 
+jobs:
+  build:
+      runs-on: ubuntu-22.04
+      steps:
+          - name: roy
+            echo "hey roy"
+  
