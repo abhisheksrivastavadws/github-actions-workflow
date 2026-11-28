@@ -1,11 +1,13 @@
-name: myfirstworkfow
-on: 
-    push:
-    workflow_dispatch: 
+name: my-first-workflow
+on: [push, workflow_dispatch]
 jobs:
-  build:
-      runs-on: ubuntu-22.04
-      steps:
-          - name: roy
-            run: echo "hey roy"
-  
+  firstJob:
+    runs-on: ubuntu:latest
+    steps:
+        - name: step1 
+          run: echo "step 1"
+  secondJob:
+    runs-on: ubuntu:latest
+    steps:
+        - name: step2 
+          run: echo "step2"
