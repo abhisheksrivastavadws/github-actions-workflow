@@ -17,3 +17,9 @@ jobs:
     steps: 
         - name: step3 
           run: echo "$hostname"
+  fourthJob:
+    runs-on: windows-latest
+    steps:
+        - name: windows-command
+          shell: pwsh
+          run: get-computerInfo
