@@ -25,10 +25,9 @@ jobs:
   downloadJob:
     runs-on: ubuntu-latest
     steps:
-      - name: step1 
-        uses: actions/download-artifact@v8
-        with:
-          name: singlefile
-          path: ./myartifact.txt
-      - name: step2 
-        run: ls -lrth
+        - name: step1 
+          uses: actions/download-artifact@v8
+          with:
+            name: singlefile
+        - name: step2 
+          run: ls -lrth
