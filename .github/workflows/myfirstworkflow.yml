@@ -28,5 +28,7 @@ jobs:
       - name: step1 
         uses: actions/download-artifact@v8
         with:
-          name: downloadsingle
+          name: singlefile
           path: ./myartifact.txt
+      - name: step2 
+        run: ls -lrth
