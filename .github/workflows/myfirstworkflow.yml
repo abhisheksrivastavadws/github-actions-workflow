@@ -8,6 +8,12 @@ jobs:
           run: |
             echo "step 1"
             ls -lrtha
+        - name: step 2 
+          uses: actions/checkout@v7
+        - name: step3
+          run: |
+            echo "step 1"
+            ls -lrtha
   secondJob:
     runs-on: ubuntu-latest
     steps:
