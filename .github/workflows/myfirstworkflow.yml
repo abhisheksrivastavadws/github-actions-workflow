@@ -22,3 +22,11 @@ jobs:
           with:
             name: singlefile
             path: ./myartifact.txt
+  downloadJob:
+    runs-on: ubuntu-latest
+    steps:
+      - name: step1 
+        uses: actions/download-artifact@v8
+        with:
+          name: downloadsingle
+          path: ./myartifact.txt
