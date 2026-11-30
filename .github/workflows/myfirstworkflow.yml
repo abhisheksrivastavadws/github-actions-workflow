@@ -22,3 +22,5 @@ jobs:
           echo "${{github.sha}}"
           echo "${{vars.VARIABLE_2}}"
           echo "${{secrets.SEC01}}"
+    environment: 
+      name: variable_1
