@@ -20,5 +20,5 @@ jobs:
         run: | 
           echo "My name is $name $surname"
           echo "${{github.sha}}"
-          echo "${{vars.VARIABLE_2}}"
+          echo "${{vars.variable_1}}"
           echo "${{secrets.SEC01}}"
