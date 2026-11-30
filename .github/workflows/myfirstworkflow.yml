@@ -2,8 +2,9 @@ name: my-first-flow
 on: 
   push:
     branches: 
-      - "feature-*"
+      # - "feature-*"
       - dev
+      - main
   workflow_dispatch:
 jobs:
   job1:
