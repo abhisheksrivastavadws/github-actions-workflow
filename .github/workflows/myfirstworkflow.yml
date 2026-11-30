@@ -24,3 +24,4 @@ jobs:
           echo "${{secrets.SEC01}}"
     environment: 
       name: variable_1
+    if: github.ref == 'refs/heads/feature2'
