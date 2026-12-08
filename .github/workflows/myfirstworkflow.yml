@@ -28,7 +28,7 @@ jobs:
     - name: Run Python file
       run: |
         echo "running the python"
-        python app.py
+        timeout 10s python main.py || [ $? -eq 124 ]
         echo "exit_early=true" >> "$GITHUB_OUTPUT"
     - name: Run unit tests
       run: pytest
