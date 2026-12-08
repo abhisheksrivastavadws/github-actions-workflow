@@ -28,6 +28,6 @@ jobs:
     - name: Run Python file
       run: |
         echo "running the python"
-        python main.py
+        python app.py
     - name: Run unit tests
       run: pytest
