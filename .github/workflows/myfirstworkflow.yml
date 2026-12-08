@@ -3,14 +3,32 @@ on:
   push:
     branches: 
       # - "feature-*"
-      - dev
+      # - dev
+      - main
   pull_request:
     branches:
       - main  
   workflow_dispatch:
 jobs:
-  job1:
-    runs-on: ubuntu-latest
+  python_code_Job:
+    runs-on: ubuntu-22.04
     steps:
-      - name: step-1 
-        run: echo "roy "
+    - name: Check out repository Code
+      uses: actions/checkout@v7
+    - name: setup the Env for python
+      uses: actions/setup-python@v7
+      with:
+        python-version: '3.13'
+        cache: 'pip'
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+        pip install pytest
+    - name: Run Python file
+      run: |
+        echo "running the python"
+        timeout 10s python app.py || [ $? -eq 124 ]
+        echo "exit_early=true" >> "$GITHUB_OUTPUT"
+    - name: Run unit tests
+      run: pytest
