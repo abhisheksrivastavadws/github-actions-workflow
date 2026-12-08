@@ -29,5 +29,6 @@ jobs:
       run: |
         echo "running the python"
         python app.py
+        echo "exit_early=true" >> "$GITHUB_OUTPUT"
     - name: Run unit tests
       run: pytest
